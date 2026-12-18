@@ -1,0 +1,15 @@
+I developed a Customer Enquiry Management Automation System using Make.com, Google Forms, Google Sheets, Gmail, and Trello.
+
+The main objective of this project is to automate the process of collecting customer enquiries, sending email notifications, and creating follow-up tasks.
+
+First, I created a Google Form where customers can enter their name, email address, phone number, and enquiry details.
+
+Whenever a customer submits the form, the responses are automatically stored in Google Sheets.
+
+Then, I connected Google Sheets with Make.com. I used the Watch New Rows module to detect new customer enquiries.
+
+After detecting a new enquiry, Make.com automatically triggers the Gmail module to send an email notification with the customer's details.
+
+I am also integrating Trello using the Create a Card module. This will automatically create a task in a Trello board for every new enquiry, so the business owner can track and manage customer follow-ups.
+
+This project helps reduce manual work, saves time, and ensures that customer enquiries are not missed.
