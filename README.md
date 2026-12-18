@@ -19,7 +19,7 @@ It collects customer enquiries through Google Forms, stores the information in G
 Customer
    |
    v
-Google Forms
+Google Forms (https://docs.google.com/forms/d/e/1FAIpQLSdKBT6LhTNo5M25-7sh27laj6bf-lsbEWiO9XoAdmrvO8ONLg/viewform?usp=dialog)
    |
    v
 Google Sheets (Form Responses)
